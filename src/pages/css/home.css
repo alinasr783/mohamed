@@ -19,15 +19,8 @@
   box-sizing: border-box;
 }
 
-body, html {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-}
 
-body {
-  font-family: 'Work Sans', sans-serif;
-}
+
 
 .home-container {
   position: fixed;

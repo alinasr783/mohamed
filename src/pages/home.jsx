@@ -1,13 +1,19 @@
 import React, { useRef } from "react";
+import { useNavigate } from "react-router-dom";
 import TextPressure from "../components/TextPressure";
 import VariableProximity from "../components/VariableProximity";
 import Hyperspeed from '../components/Hyperspeed';
 import TargetCursor from '../components/TargetCursor';
+import StarBorder from '../components/StarBorder'
+import TextTrail from '../components/TextTrail';
 
-import "./home.css";
+
+
+import "./css/home.css";
 
 const Home = () => {
   const containerRef = useRef(null);
+  const navigate = useNavigate();
   return (
     <div className="home-container">
       <div className="background-animation">
@@ -55,9 +61,15 @@ const Home = () => {
         </p>
 
         <div className="cta-buttons">
-          <a className="btn-primary cursor-target" href="#">
+          <StarBorder
+            as="button"
+            className="custom-class cursor-target"
+            color="cyan"
+            speed="5s"
+            onClick={() => navigate("/projects")}
+          >
             View My Work
-          </a>
+          </StarBorder>
           <a className="btn-secondary cursor-target" href="#">
             Get In Touch <span aria-hidden="true">→</span>
           </a>

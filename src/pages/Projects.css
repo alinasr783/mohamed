@@ -1,0 +1,118 @@
+.projects-container {
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: 'Work Sans', sans-serif;
+  background: #1a202c;
+  width: 100vw;
+}
+
+.projects-header {
+  margin-bottom: 3rem;
+}
+
+.projects-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.projects-subtitle {
+  font-size: 1rem;
+  color: #718096;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.dark .project-card {
+  background: rgba(0, 0, 0, 0.2);
+  border-color: #2d3748;
+}
+
+.project-image {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 1.5rem;
+}
+
+.project-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.dark .project-title {
+  color: #f7fafc;
+}
+
+.project-description {
+  font-size: 0.875rem;
+  color: #718096;
+  line-height: 1.5;
+}
+
+.dark .project-description {
+  color: #cbd5e0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .projects-container {
+    padding: 1rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .projects-title {
+    font-size: 1.875rem;
+  }
+
+  .project-image {
+    height: 200px;
+  }
+
+  .project-content {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-title {
+    font-size: 1.5rem;
+  }
+
+  .projects-subtitle {
+    font-size: 0.875rem;
+  }
+
+  .project-image {
+    height: 180px;
+  }
+}
